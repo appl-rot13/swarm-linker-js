@@ -3,8 +3,10 @@ updates:
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: weekly
-      day: friday
+      interval: "weekly"
+      day: "saturday"
+      time: "08:00"
+      timezone: "Asia/Tokyo"
     groups:
       codeql-actions:
         patterns:
@@ -13,8 +15,10 @@ updates:
   - package-ecosystem: npm
     directory: "/"
     schedule:
-      interval: weekly
-      day: friday
+      interval: "weekly"
+      day: "saturday"
+      time: "08:00"
+      timezone: "Asia/Tokyo"
     groups:
       dev-dependencies:
         patterns:
